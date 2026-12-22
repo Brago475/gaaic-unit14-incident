@@ -1,0 +1,11 @@
+{
+  "artifact": "cougar-advising.tar.gz",
+  "version": "v1.0.0",
+  "sha256": "51d69952942212d2c5dc5f04ba1c50af9008c0e44c063ca091da430f5227fa17",
+  "source_commit": "ccbafc00039b97b8da94a46cfa89b3401db9e06e",
+  "source_repository": "Brago475/gaaic-unit14-incident",
+  "build_run": "https://github.com/Brago475/gaaic-unit14-incident/actions/runs/50962678323/attempts/1",
+  "builder": "Brago475/gaaic-unit14-incident/.github/workflows/release.yml@refs/heads/main",
+  "runner": "Linux/X64 ubuntu26 20261214.36.1",
+  "built_at": "2026-12-22T03:23:59Z"
+}
