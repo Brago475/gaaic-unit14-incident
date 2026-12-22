@@ -1,0 +1,87 @@
+{
+  "url": "https://api.github.com/repos/Brago475/gaaic-unit14-incident/issues/1",
+  "repository_url": "https://api.github.com/repos/Brago475/gaaic-unit14-incident",
+  "labels_url": "https://api.github.com/repos/Brago475/gaaic-unit14-incident/issues/1/labels{/name}",
+  "comments_url": "https://api.github.com/repos/Brago475/gaaic-unit14-incident/issues/1/comments",
+  "events_url": "https://api.github.com/repos/Brago475/gaaic-unit14-incident/issues/1/events",
+  "html_url": "https://github.com/Brago475/gaaic-unit14-incident/issues/1",
+  "id": 7173472212,
+  "node_id": "I_kwDOWcuHq88AAAABq5J_1A",
+  "number": 1,
+  "title": "[INCIDENT] cougar-advising - compromised dependency @cps5981-lab/tz-helper in release v1.0.0",
+  "user": {
+    "login": "Brago475",
+    "id": 95704031,
+    "node_id": "U_kgDOBbRT3w",
+    "avatar_url": "https://avatars.githubusercontent.com/u/95704031?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/Brago475",
+    "html_url": "https://github.com/Brago475",
+    "followers_url": "https://api.github.com/users/Brago475/followers",
+    "following_url": "https://api.github.com/users/Brago475/following{/other_user}",
+    "gists_url": "https://api.github.com/users/Brago475/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/Brago475/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/Brago475/subscriptions",
+    "organizations_url": "https://api.github.com/users/Brago475/orgs",
+    "repos_url": "https://api.github.com/users/Brago475/repos",
+    "events_url": "https://api.github.com/users/Brago475/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/Brago475/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "labels": [
+
+  ],
+  "state": "open",
+  "locked": false,
+  "assignees": [
+
+  ],
+  "milestone": null,
+  "comments": 2,
+  "created_at": "2026-12-22T03:26:26Z",
+  "updated_at": "2026-12-22T03:33:25Z",
+  "closed_at": null,
+  "assignee": null,
+  "author_association": "OWNER",
+  "issue_field_values": [
+
+  ],
+  "type": null,
+  "status": {
+    "id": 2,
+    "name": "Backlog",
+    "category": "backlog"
+  },
+  "active_lock_reason": null,
+  "sub_issues_summary": {
+    "total": 0,
+    "completed": 0,
+    "percent_completed": 0
+  },
+  "issue_dependencies_summary": {
+    "blocked_by": 0,
+    "total_blocked_by": 0,
+    "blocking": 0,
+    "total_blocking": 0
+  },
+  "body": "> Simulated exercise for CPS 5981 Unit 14. The dependency is inert; REGISTRY_TOKEN is a fake lab credential.\n\n## Declaration (minute zero)\n- Declared at (UTC): time this issue was opened\n- Incident Commander: @Brago475 (James Mardi)\n- Communications Lead: @Brago475\n- Operations / Investigation: @Brago475\n- Scribe: @Brago475\n- Note: one-person team. Roles are held separately in time: IC decisions are recorded here before Ops acts.\n- Severity: SEV-1  - reason: confirmed malicious dependency (@cps5981-lab/tz-helper 2.4.1) inside a published release; the build job could read REGISTRY_TOKEN.\n- Preserve-first rule acknowledged (SEV-1/2): [x] Nothing is remediated until the release artifact, lockfile, run records and logs are preserved and hashed.\n\n## Timeline (append-only; every action is a comment with its own UTC time)\n- 00:00  declared; roles assigned; SEV-1\n\n## Scope (filled as preservation makes it answerable)\n- Affected service(s): cougar-advising\n- Affected identities / credentials: REGISTRY_TOKEN (repo secret), release workflow GITHUB_TOKEN (contents: write)\n- Affected builds / environments: release v1.0.0 (to be confirmed by preservation)\n- Data in scope: none (static front end; no user data)\n\n## Communications log\n- Internal updates: every 30 min while SEV-1 (comments below)\n- External message (hour two) - approved by: IC (@Brago475)\n\n## Action items (each becomes a tracked issue: owner + due date)\n- [ ] see postmortem.md",
+  "closed_by": null,
+  "reactions": {
+    "url": "https://api.github.com/repos/Brago475/gaaic-unit14-incident/issues/1/reactions",
+    "total_count": 0,
+    "+1": 0,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 0,
+    "eyes": 0
+  },
+  "timeline_url": "https://api.github.com/repos/Brago475/gaaic-unit14-incident/issues/1/timeline",
+  "performed_via_github_app": null,
+  "state_reason": null,
+  "pinned_comment": null
+}

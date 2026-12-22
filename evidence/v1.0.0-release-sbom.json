@@ -1,0 +1,280 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.7",
+  "serialNumber": "urn:uuid:a0d06fb3-5313-4a23-afce-1fb214c56c67",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-22T03:24:02Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "author": "anchore",
+          "name": "syft",
+          "version": "1.54.0"
+        }
+      ]
+    },
+    "component": {
+      "bom-ref": "6d973203015b6e2b",
+      "type": "application",
+      "name": "cougar-advising.tar.gz",
+      "version": "v1.0.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "51d69952942212d2c5dc5f04ba1c50af9008c0e44c063ca091da430f5227fa17"
+        }
+      ]
+    },
+    "properties": [
+      {
+        "name": "cps5981:release:version",
+        "value": "v1.0.0"
+      },
+      {
+        "name": "cps5981:release:sha256",
+        "value": "51d69952942212d2c5dc5f04ba1c50af9008c0e44c063ca091da430f5227fa17"
+      },
+      {
+        "name": "cps5981:release:source_commit",
+        "value": "ccbafc00039b97b8da94a46cfa89b3401db9e06e"
+      },
+      {
+        "name": "cps5981:release:build_run",
+        "value": "https://github.com/Brago475/gaaic-unit14-incident/actions/runs/50962678323/attempts/1"
+      },
+      {
+        "name": "cps5981:release:builder",
+        "value": "Brago475/gaaic-unit14-incident/.github/workflows/release.yml@refs/heads/main"
+      },
+      {
+        "name": "cps5981:release:built_at",
+        "value": "2026-12-22T03:23:59Z"
+      }
+    ]
+  },
+  "components": [
+    {
+      "bom-ref": "pkg:npm/%40cps5981-lab/tz-helper@2.4.1?package-id=60128fca1c129796",
+      "type": "library",
+      "name": "@cps5981-lab/tz-helper",
+      "version": "2.4.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "cpe": "cpe:2.3:a:\\@cps5981-lab\\/tz-helper:\\@cps5981-lab\\/tz-helper:2.4.1:*:*:*:*:*:*:*",
+      "purl": "pkg:npm/%40cps5981-lab/tz-helper@2.4.1",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "javascript-lock-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "javascript"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "npm"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "javascript-npm-package-lock-entry"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:\\@cps5981-lab\\/tz-helper:\\@cps5981_lab\\/tz_helper:2.4.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:\\@cps5981_lab\\/tz_helper:\\@cps5981-lab\\/tz-helper:2.4.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:\\@cps5981_lab\\/tz_helper:\\@cps5981_lab\\/tz_helper:2.4.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:\\@cps5981-lab\\/tz:\\@cps5981-lab\\/tz-helper:2.4.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:\\@cps5981-lab\\/tz:\\@cps5981_lab\\/tz_helper:2.4.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:\\@cps5981_lab\\/tz:\\@cps5981-lab\\/tz-helper:2.4.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:\\@cps5981_lab\\/tz:\\@cps5981_lab\\/tz_helper:2.4.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:\\@cps5981:\\@cps5981-lab\\/tz-helper:2.4.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:\\@cps5981:\\@cps5981_lab\\/tz_helper:2.4.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "cougar-advising/package-lock.json"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/cougar-advising@1.0.0?package-id=2113c01e39bf8e27",
+      "type": "library",
+      "name": "cougar-advising",
+      "version": "1.0.0",
+      "cpe": "cpe:2.3:a:cougar-advising:cougar-advising:1.0.0:*:*:*:*:*:*:*",
+      "purl": "pkg:npm/cougar-advising@1.0.0",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "javascript-lock-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "javascript"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "npm"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "javascript-npm-package-lock-entry"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:cougar-advising:cougar_advising:1.0.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:cougar_advising:cougar-advising:1.0.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:cougar_advising:cougar_advising:1.0.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:cougar:cougar-advising:1.0.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:cougar:cougar_advising:1.0.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "cougar-advising/package-lock.json"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/dayjs@1.11.13?package-id=6f17732a81d6388d",
+      "type": "library",
+      "name": "dayjs",
+      "version": "1.11.13",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "cpe": "cpe:2.3:a:dayjs:dayjs:1.11.13:*:*:*:*:*:*:*",
+      "purl": "pkg:npm/dayjs@1.11.13",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "javascript-lock-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "javascript"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "npm"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "javascript-npm-package-lock-entry"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "cougar-advising/package-lock.json"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/dompurify@3.2.4?package-id=428be91120a8937e",
+      "type": "library",
+      "name": "dompurify",
+      "version": "3.2.4",
+      "licenses": [
+        {
+          "expression": "MPL-2.0 OR Apache-2.0"
+        }
+      ],
+      "cpe": "cpe:2.3:a:dompurify:dompurify:3.2.4:*:*:*:*:*:*:*",
+      "purl": "pkg:npm/dompurify@3.2.4",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "javascript-lock-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "javascript"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "npm"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "javascript-npm-package-lock-entry"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "cougar-advising/package-lock.json"
+        }
+      ]
+    },
+    {
+      "bom-ref": "16690906ef6a3aa5",
+      "type": "file",
+      "name": "/tmp/syft-archive-contents-1199752283/cougar-advising/package-lock.json",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "bc2f450b98438474536479fa52af676637cfa741"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "68f822131e2692f3ee543bff0a66bc400697ab478b91261afa310b8e8124b739"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:npm/cougar-advising@1.0.0?package-id=2113c01e39bf8e27",
+      "dependsOn": [
+        "pkg:npm/%40cps5981-lab/tz-helper@2.4.1?package-id=60128fca1c129796",
+        "pkg:npm/dayjs@1.11.13?package-id=6f17732a81d6388d",
+        "pkg:npm/dompurify@3.2.4?package-id=428be91120a8937e"
+      ]
+    }
+  ]
+}
