@@ -1,0 +1,11 @@
+{
+  "name": "cougar-advising",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Demo front end for CPS 5981 Lab 14",
+  "dependencies": {
+    "@cps5981-lab/tz-helper": "^2.4.0",
+    "dayjs": "1.11.13",
+    "dompurify": "3.2.4"
+  }
+}
